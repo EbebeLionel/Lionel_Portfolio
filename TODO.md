@@ -4,10 +4,8 @@ Things the build needs from you that I couldn't verify.
 
 ## Required before sharing the link
 
-- [ ] **Résumé PDF** — replace the placeholder at
-      `public/Lionel-Ebebe-Resume.pdf`.
-- [ ] **Domain** — `site.url` in `src/content/site.ts` is currently
-      `https://lionelebebe.com`. Change it to whatever you actually register.
+- [x] **Résumé PDF** — replaced with the real file.
+- [x] **Domain** — live at `https://www.lionelebebe.com`, `site.url` updated.
 - [ ] **Public email** — the site uses `em3820@columbia.edu` everywhere. If you
       want a personal address public instead, change `site.email`.
 

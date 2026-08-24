@@ -13,7 +13,7 @@ export const site = {
     "Full-stack & ML-adjacent engineer shipping real products, not demos.",
   availability: "Open to SWE internships & new-grad roles",
   location: "New York, NY",
-  url: "https://lionelebebe.com",
+  url: "https://www.lionelebebe.com",
   email: "em3820@columbia.edu",
   github: "https://github.com/EbebeLionel",
   githubUser: "EbebeLionel",
